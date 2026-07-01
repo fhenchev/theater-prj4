@@ -11,14 +11,7 @@
 <body>
 <header>
     <h1>Reservierung Schritt 1</h1>
-    <nav>
-        <a href="${pageContext.request.contextPath}/start">Start</a>
-        <a href="${pageContext.request.contextPath}/auffuehrungen">Auffuehrungen</a>
-        <a href="${pageContext.request.contextPath}/personen">Personen</a>
-        <a href="${pageContext.request.contextPath}/reservierung/start">Reservierung starten</a>
-        <a href="${pageContext.request.contextPath}/reservierungen">Reservierungen</a>
-        <a href="${pageContext.request.contextPath}/entleihen">Rollenbuch entleihen</a>
-    </nav>
+    <%@ include file="nav.jspf" %>
 </header>
 <main>
     <div class="card">

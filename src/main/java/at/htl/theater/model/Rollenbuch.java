@@ -13,23 +13,9 @@ public class Rollenbuch {
         this.autor = autor;
     }
 
-    public int getInventarnummer() {
-        return inventarnummer;
-    }
-
-    public String getIsbn() {
-        return isbn;
-    }
-
-    public String getTheaterstueckName() {
-        return theaterstueckName;
-    }
-
-    public String getAutor() {
-        return autor;
-    }
-
-    public String getAnzeigeName() {
-        return inventarnummer + " - " + theaterstueckName + " / " + autor;
-    }
+    public int getInventarnummer() { return inventarnummer; }
+    public String getIsbn() { return isbn; }
+    public String getTheaterstueckName() { return theaterstueckName; }
+    public String getAutor() { return autor; }
+    public String getAnzeigeName() { return inventarnummer + " - " + theaterstueckName + " / " + autor; }
 }

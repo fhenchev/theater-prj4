@@ -18,23 +18,9 @@ public class Entlehnung {
         this.ausgeliehenAm = ausgeliehenAm;
     }
 
-    public int getInventarnummer() {
-        return inventarnummer;
-    }
-
-    public String getTheaterstueckName() {
-        return theaterstueckName;
-    }
-
-    public int getAngestelltennummer() {
-        return angestelltennummer;
-    }
-
-    public String getAngestellterName() {
-        return angestellterName;
-    }
-
-    public LocalDate getAusgeliehenAm() {
-        return ausgeliehenAm;
-    }
+    public int getInventarnummer() { return inventarnummer; }
+    public String getTheaterstueckName() { return theaterstueckName; }
+    public int getAngestelltennummer() { return angestelltennummer; }
+    public String getAngestellterName() { return angestellterName; }
+    public LocalDate getAusgeliehenAm() { return ausgeliehenAm; }
 }

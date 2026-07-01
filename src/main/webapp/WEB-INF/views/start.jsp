@@ -10,16 +10,7 @@
 <body>
 <header>
     <h1>Theater PRJ4</h1>
-    <nav>
-        <nav>
-            <a href="${pageContext.request.contextPath}/start">Start</a>
-            <a href="${pageContext.request.contextPath}/auffuehrungen">Auffuehrungen</a>
-            <a href="${pageContext.request.contextPath}/personen">Personen</a>
-            <a href="${pageContext.request.contextPath}/reservierung/start">Reservierung starten</a>
-            <a href="${pageContext.request.contextPath}/reservierungen">Reservierungen</a>
-            <a href="${pageContext.request.contextPath}/entleihen">Rollenbuch entleihen</a>
-        </nav>
-    </nav>
+    <%@ include file="nav.jspf" %>
 </header>
 <main>
     <div class="card">

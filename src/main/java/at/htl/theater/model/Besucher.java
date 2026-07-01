@@ -13,23 +13,9 @@ public class Besucher {
         this.lieblingskuenstler = lieblingskuenstler;
     }
 
-    public int getKundennummer() {
-        return kundennummer;
-    }
-
-    public String getVorname() {
-        return vorname;
-    }
-
-    public String getNachname() {
-        return nachname;
-    }
-
-    public String getLieblingskuenstler() {
-        return lieblingskuenstler;
-    }
-
-    public String getAnzeigeName() {
-        return kundennummer + " - " + vorname + " " + nachname;
-    }
+    public int getKundennummer() { return kundennummer; }
+    public String getVorname() { return vorname; }
+    public String getNachname() { return nachname; }
+    public String getLieblingskuenstler() { return lieblingskuenstler; }
+    public String getAnzeigeName() { return kundennummer + " - " + vorname + " " + nachname; }
 }

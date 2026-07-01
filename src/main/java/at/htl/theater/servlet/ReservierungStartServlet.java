@@ -17,7 +17,6 @@ import java.time.LocalTime;
 @WebServlet("/reservierung/start")
 public class ReservierungStartServlet extends HttpServlet {
     public static final String SESSION_DRAFT = "reservierungDraft";
-
     private final AuffuehrungDAO auffuehrungDAO = new AuffuehrungDAO();
 
     @Override

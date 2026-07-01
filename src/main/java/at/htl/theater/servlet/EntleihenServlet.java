@@ -8,8 +8,8 @@ import jakarta.servlet.http.HttpServletRequest;
 import jakarta.servlet.http.HttpServletResponse;
 
 import java.io.IOException;
-import java.sql.SQLIntegrityConstraintViolationException;
 import java.sql.SQLException;
+import java.sql.SQLIntegrityConstraintViolationException;
 
 @WebServlet("/entleihen")
 public class EntleihenServlet extends HttpServlet {
@@ -44,7 +44,8 @@ public class EntleihenServlet extends HttpServlet {
             req.setAttribute("error", "Diese Entlehnung verletzt eine Datenbankregel. Wahrscheinlich ist das Rollenbuch bereits entliehen.");
             doGet(req, resp);
         } catch (SQLException e) {
-            throw new ServletException("Entlehnung konnte nicht gespeichert werden", e);
+            req.setAttribute("error", "Entlehnung konnte nicht gespeichert werden: " + e.getMessage());
+            doGet(req, resp);
         }
     }
 }

@@ -25,35 +25,12 @@ public class Auffuehrung {
         this.kuenstler = kuenstler;
     }
 
-    public LocalDate getDatum() {
-        return datum;
-    }
-
-    public LocalTime getUhrzeit() {
-        return uhrzeit;
-    }
-
-    public String getTheaterstueckName() {
-        return theaterstueckName;
-    }
-
-    public String getRegisseur() {
-        return regisseur;
-    }
-
-    public BigDecimal getBudget() {
-        return budget;
-    }
-
-    public int getNotwendigeBuehnenarbeiter() {
-        return notwendigeBuehnenarbeiter;
-    }
-
-    public String getKuenstler() {
-        return kuenstler;
-    }
-
-    public String getKey() {
-        return datum + "|" + uhrzeit;
-    }
+    public LocalDate getDatum() { return datum; }
+    public LocalTime getUhrzeit() { return uhrzeit; }
+    public String getTheaterstueckName() { return theaterstueckName; }
+    public String getRegisseur() { return regisseur; }
+    public BigDecimal getBudget() { return budget; }
+    public int getNotwendigeBuehnenarbeiter() { return notwendigeBuehnenarbeiter; }
+    public String getKuenstler() { return kuenstler; }
+    public String getKey() { return datum + "|" + uhrzeit; }
 }

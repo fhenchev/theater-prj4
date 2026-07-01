@@ -23,31 +23,11 @@ public class Reservierung {
         this.theaterstueckName = theaterstueckName;
     }
 
-    public int getReservierungsnummer() {
-        return reservierungsnummer;
-    }
-
-    public String getSitzplatz() {
-        return sitzplatz;
-    }
-
-    public int getBesucherId() {
-        return besucherId;
-    }
-
-    public String getBesucherName() {
-        return besucherName;
-    }
-
-    public LocalDate getDatum() {
-        return datum;
-    }
-
-    public LocalTime getUhrzeit() {
-        return uhrzeit;
-    }
-
-    public String getTheaterstueckName() {
-        return theaterstueckName;
-    }
+    public int getReservierungsnummer() { return reservierungsnummer; }
+    public String getSitzplatz() { return sitzplatz; }
+    public int getBesucherId() { return besucherId; }
+    public String getBesucherName() { return besucherName; }
+    public LocalDate getDatum() { return datum; }
+    public LocalTime getUhrzeit() { return uhrzeit; }
+    public String getTheaterstueckName() { return theaterstueckName; }
 }

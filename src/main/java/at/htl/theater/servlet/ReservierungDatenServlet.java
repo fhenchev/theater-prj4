@@ -43,25 +43,28 @@ public class ReservierungDatenServlet extends HttpServlet {
             return;
         }
 
-        String sitzplatz = req.getParameter("sitzplatz");
         String besucherIdText = req.getParameter("besucherId");
-        if (sitzplatz == null || sitzplatz.isBlank() || besucherIdText == null || besucherIdText.isBlank()) {
-            req.setAttribute("error", "Bitte Besucher und Sitzplatz angeben.");
-            doGet(req, resp);
-            return;
-        }
+        String sitzplatz = req.getParameter("sitzplatz");
 
         try {
             int besucherId = Integer.parseInt(besucherIdText);
             Besucher besucher = besucherDAO.findById(besucherId)
-                    .orElseThrow(() -> new ServletException("Besucher wurde nicht gefunden."));
-            draft.setBesucherId(besucherId);
+                    .orElseThrow(() -> new IllegalArgumentException("Besucher wurde nicht gefunden."));
+
+            if (sitzplatz == null || sitzplatz.isBlank()) {
+                req.setAttribute("error", "Bitte einen Sitzplatz eingeben.");
+                doGet(req, resp);
+                return;
+            }
+
+            draft.setBesucherId(besucher.getKundennummer());
             draft.setBesucherName(besucher.getVorname() + " " + besucher.getNachname());
-            draft.setSitzplatz(sitzplatz.trim().toUpperCase());
+            draft.setSitzplatz(sitzplatz.trim());
+
             req.getSession(true).setAttribute(ReservierungStartServlet.SESSION_DRAFT, draft);
             resp.sendRedirect(req.getContextPath() + "/reservierung/pruefen");
-        } catch (NumberFormatException e) {
-            req.setAttribute("error", "Ungueltige Besuchernummer.");
+        } catch (NumberFormatException | IllegalArgumentException e) {
+            req.setAttribute("error", "Bitte einen gueltigen Besucher auswaehlen.");
             doGet(req, resp);
         } catch (SQLException e) {
             throw new ServletException("Besucher konnte nicht gelesen werden", e);
