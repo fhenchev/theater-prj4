@@ -63,7 +63,7 @@ public class ReservierungDatenServlet extends HttpServlet {
 
             req.getSession(true).setAttribute(ReservierungStartServlet.SESSION_DRAFT, draft);
             resp.sendRedirect(req.getContextPath() + "/reservierung/pruefen");
-        } catch (NumberFormatException | IllegalArgumentException e) {
+        } catch (IllegalArgumentException e) {
             req.setAttribute("error", "Bitte einen gueltigen Besucher auswaehlen.");
             doGet(req, resp);
         } catch (SQLException e) {
